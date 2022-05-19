@@ -18,6 +18,18 @@
 예를 들어 `ModelViewSet`을 상속받으면, 해당 모델에 접근하는 모든 메소드를 선언해준다.
 [**generic views**](#generic-views)에서 언급한 것과 마찬가지로 `get`만 지원하는 **viewset**, `ReadOnlyModelViewSet`을 사용할 수 있다.
 
+> **viewset**은 router와 함께 사용한다. 하지만 왜인지 아래처럼 작성한 코드는 view를 확인하지 못했다.
+
+```python
+router = DefaultRouter()
+router.register(r'path1', Path1ViewSet)
+
+urlpatterns = [
+   path('', include(router.urls),
+   path('path2', Path2View.as_view())
+]
+```
+
 ## 🚪 Auth
 
 ### [authentication](https://www.django-rest-framework.org/api-guide/authentication/)
