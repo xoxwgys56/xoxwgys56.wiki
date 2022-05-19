@@ -1,6 +1,6 @@
 # DRF NOTE
 
-## Model
+## 📕 Model
 
 ### [views](https://www.django-rest-framework.org/api-guide/views/)
 
@@ -18,7 +18,14 @@
 예를 들어 `ModelViewSet`을 상속받으면, 해당 모델에 접근하는 모든 메소드를 선언해준다.
 [**generic views**](#generic-views)에서 언급한 것과 마찬가지로 `get`만 지원하는 **viewset**, `ReadOnlyModelViewSet`을 사용할 수 있다.
 
+## 🚪 Auth
 
-## [permission](https://www.django-rest-framework.org/api-guide/permissions/)
+### [authentication](https://www.django-rest-framework.org/api-guide/authentication/)
+
+**authnetication** 자체로는 리퀘스트를 수용하거나 거절할 수 없다. **authentication**는 사용자를 식별해서 credentials를 만들어서 리퀘스트에서 사용하도록 하는 것이다.
+
+> **Note**: Don't forget that authentication by itself won't allow or disallow an incoming request, it simply identifies the credentials that the request was made with.
+
+### [permission](https://www.django-rest-framework.org/api-guide/permissions/)
 
 pass
