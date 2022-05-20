@@ -30,6 +30,14 @@ urlpatterns = [
 ]
 ```
 
+## [Response](https://www.django-rest-framework.org/api-guide/responses/)
+
+### Response
+
+**drf**의 기본 응답 코드는 200이다.
+
+> status: A status code for the response. Defaults to 200. See also [status codes](https://www.django-rest-framework.org/api-guide/status-codes/).
+
 ## 🚪 Auth
 
 ### [authentication](https://www.django-rest-framework.org/api-guide/authentication/)
