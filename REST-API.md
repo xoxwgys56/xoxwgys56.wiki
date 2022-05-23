@@ -1,5 +1,7 @@
 # status code
 
+see [list-of-HTTP-status-codes](https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#4xx_Client_errors) in wikipedia.
+
 ## 🫵🏻 GET
 
 retrieve something
@@ -24,6 +26,10 @@ create new resource
 ### 🔴 negative
 
 - 400: failed creation
+
+### read more
+
+- [is-it-ok-return-http-status-404-in-the-post](https://stackoverflow.com/questions/44915255/is-it-ok-return-http-status-404-in-the-post)
 
 
 ## 👛 PUT
@@ -50,3 +56,6 @@ destroy exist resource
 ### 🟢 positive
 
 - 202: succeed removed (destroy request is accepted)
+
+## Read more
+
