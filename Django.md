@@ -67,6 +67,14 @@ urlpatterns = [
 ]
 ```
 
+### Get Model instance from serializer
+
+copied from [django-rest-framework-getting-a-model-instance-after-serialization](https://stackoverflow.com/questions/39044759/django-rest-framework-getting-a-model-instance-after-serialization)
+
+```python
+model_obj = serializer.save()
+```
+
 ## [Response](https://www.django-rest-framework.org/api-guide/responses/)
 
 ### Response
