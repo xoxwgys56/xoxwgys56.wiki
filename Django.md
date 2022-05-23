@@ -27,6 +27,14 @@ def myview(request):
 
 - https://stackoverflow.com/questions/51922641/what-is-the-function-of-the-name-parameter-in-django-urls-path
 
+## Model
+
+get multiple model instance using array.
+
+```python
+model_list_from_filter = ModelClass.objects.filter(pk__in=instance_id_of_array)
+```
+
 # DRF NOTE
 
 ## 📕 Model
