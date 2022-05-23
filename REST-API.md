@@ -1,6 +1,8 @@
 # status code
 
-## 🫵🏻 get
+## 🫵🏻 GET
+
+retrieve something
 
 ### 🟢 positive
 
@@ -11,7 +13,9 @@
 - 400: invalid request
 - 404: no such resource
 
-## 🎉 create
+## 🎉 POST
+
+create new resource
 
 ### 🟢 positive
 
@@ -22,7 +26,9 @@
 - 400: failed creation
 
 
-## 👛 put
+## 👛 PUT
+
+update exist resource
 
 ### 🟢 positive
 
@@ -37,7 +43,9 @@
 
 - [should-a-restful-put-operation-return-something](https://stackoverflow.com/questions/797834/should-a-restful-put-operation-return-something)
 
-## 💥 delete
+## 💥 DELETE
+
+destroy exist resource
 
 ### 🟢 positive
 
