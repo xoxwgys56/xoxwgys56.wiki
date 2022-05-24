@@ -57,3 +57,7 @@ destroy exist resource
 
 - 202: succeed removed (destroy request is accepted)
 
+### 🔴 negative
+
+- 404: resource not found
+- 410: resource already removed
