@@ -93,4 +93,37 @@ model_obj = serializer.save()
 
 ### [permission](https://www.django-rest-framework.org/api-guide/permissions/)
 
-pass
+example:
+- resource access (read, update only)
+- API call (send message is *manager* only)
+
+in view, we can define permission like below:
+
+```python
+class MyView(viewsets.ViewSet):
+   permission_classes = [IsAdmin] # permission
+
+   def retrieve(self, request, pk):
+      print('view job')
+      return Response()
+```
+
+permission call before print 'view job'. see permission detail:
+
+```python
+from rest_framework.permissions import BasePermission
+
+
+class IsAdmin(BasePermission):
+   message = 'permission denied'
+
+   def has_permission(self, request, view):
+      # some permission logic
+      if request.user.username == 'admin':
+         return True
+      else:
+         return False
+```
+
+also you can override another method `has_object_permission`. which called `get`, `update`, `destroy` .. object specified method. (not called `list` method).  
+if you override both of `has_permission` and `has_object_permission`, it gonna call together. (there is calling priority, but skip this)  
