@@ -25,7 +25,19 @@ def myview(request):
 
 #### Read more
 
-- https://stackoverflow.com/questions/51922641/what-is-the-function-of-the-name-parameter-in-django-urls-path
+- stackoverflow (what-is-the-function-of-the-name-parameter-in-django-urls-path)[https://stackoverflow.com/questions/51922641/what-is-the-function-of-the-name-parameter-in-django-urls-path]
+
+### `.reverse`
+
+add argument inside of path.
+
+```python
+reverse('edit_project', kwargs={'project_id':4})
+```
+
+#### Read more
+
+- stackoverflow (django-reverse-with-arguments-and-keyword-arguments-not-found)[https://stackoverflow.com/questions/13202385/django-reverse-with-arguments-and-keyword-arguments-not-found]
 
 ## Model
 
@@ -127,3 +139,8 @@ class IsAdmin(BasePermission):
 
 also you can override another method `has_object_permission`. which called `get`, `update`, `destroy` .. object specified method. (not called `list` method).  
 if you override both of `has_permission` and `has_object_permission`, it gonna call together. (there is calling priority, but skip this)  
+
+
+## testing
+
+### test
