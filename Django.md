@@ -37,7 +37,7 @@ reverse('edit_project', kwargs={'project_id':4})
 
 #### Read more
 
-- stackoverflow (django-reverse-with-arguments-and-keyword-arguments-not-found)[https://stackoverflow.com/questions/13202385/django-reverse-with-arguments-and-keyword-arguments-not-found]
+- stackoverflow [django-reverse-with-arguments-and-keyword-arguments-not-found](https://stackoverflow.com/questions/13202385/django-reverse-with-arguments-and-keyword-arguments-not-found)
 
 ## Model
 
@@ -156,4 +156,4 @@ client.force_login(user=user) # this method return nothing
 
 #### Read more
 
-- stackoverflow (django-apiclient-login-not-working)[https://stackoverflow.com/questions/37513050/django-apiclient-login-not-working]
+- stackoverflow [django-apiclient-login-not-working](https://stackoverflow.com/questions/37513050/django-apiclient-login-not-working)
