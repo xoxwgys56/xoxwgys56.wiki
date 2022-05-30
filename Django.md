@@ -25,7 +25,7 @@ def myview(request):
 
 #### Read more
 
-- stackoverflow (what-is-the-function-of-the-name-parameter-in-django-urls-path)[https://stackoverflow.com/questions/51922641/what-is-the-function-of-the-name-parameter-in-django-urls-path]
+- stackoverflow [what-is-the-function-of-the-name-parameter-in-django-urls-path](https://stackoverflow.com/questions/51922641/what-is-the-function-of-the-name-parameter-in-django-urls-path)
 
 ### `.reverse`
 
