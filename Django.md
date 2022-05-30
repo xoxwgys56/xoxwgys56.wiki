@@ -141,6 +141,19 @@ also you can override another method `has_object_permission`. which called `get`
 if you override both of `has_permission` and `has_object_permission`, it gonna call together. (there is calling priority, but skip this)  
 
 
-## testing
+## 🧪 Testing
 
-### test
+### login
+
+use `APIClient`
+
+```python
+user = User.objects.first()
+
+client = APIClient()
+client.force_login(user=user) # this method return nothing
+```
+
+#### Read more
+
+- stackoverflow (django-apiclient-login-not-working)[https://stackoverflow.com/questions/37513050/django-apiclient-login-not-working]
