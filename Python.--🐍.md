@@ -19,4 +19,19 @@ assert isinstance(name, str)
 
 #### Read more
 
-- [define-a-jsonable-type-using-mypy-pep-526](https://stackoverflow.com/questions/51291722/define-a-jsonable-type-using-mypy-pep-526)
+- stackoverflow [define-a-jsonable-type-using-mypy-pep-526](https://stackoverflow.com/questions/51291722/define-a-jsonable-type-using-mypy-pep-526)
+
+## 🕵🏻 Exception
+
+### multiple exception
+
+```python
+try:
+   pass
+except (IDontLikeYouException, YouAreBeingMeanException) as e:
+   pass
+```
+
+#### Read more
+
+- stackoverflow [catch-multiple-exceptions-in-one-line-except-block](https://stackoverflow.com/questions/6470428/catch-multiple-exceptions-in-one-line-except-block)
