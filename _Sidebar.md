@@ -1,6 +1,6 @@
 # QUICK MENU
 
-- [DJANGO](./Django#django-note)
-- [DRF](./Django#drf-note)
+- [DJANGO](./Django)
+- [DRF](./DRF)
 - [REST](./REST-API)
 - [📕 📕 📕](./Bookmarks)
