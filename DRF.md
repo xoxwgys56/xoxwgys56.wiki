@@ -64,6 +64,35 @@ class MyModelSerializer(serializers.ModelSerializer):
 
 - medium [custom-validations-for-serializer-fields-django-rest-framework](https://micropyramid.medium.com/custom-validations-for-serializer-fields-django-rest-framework-44feabc1d06b)
 
+## 👀 View
+
+### QuerySet
+
+it might be failed edit `request.data` directly. because data is immutable.  
+
+```python
+
+
+```
+
+#### Read more
+
+- [this-querydict-instance-is-immutable](https://stackoverflow.com/questions/44717442/this-querydict-instance-is-immutable)
+
+### add parser
+
+```python
+from rest_framework.parsers import JSONParser
+
+
+class ExampleView(APIView):
+    parser_classes = [JSONParser] # add like this
+
+    def post(self, request, format=None):
+        # now every `request.data` type is dictionary.
+        return Response({'received data': request.data})
+```
+
 ## [Response](https://www.django-rest-framework.org/api-guide/responses/)
 
 ### Response
