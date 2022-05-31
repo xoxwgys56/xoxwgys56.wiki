@@ -1,5 +1,5 @@
-# side bar
+# quick menu
 
-- 1
-- 2
-- 3
+- [django](./Django.md)
+- [REST](./REST-API.md)
+- [book marks](./Bookmarks.md)
