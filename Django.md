@@ -51,6 +51,8 @@ model_list_from_filter = ModelClass.objects.filter(pk__in=instance_id_of_array)
 
 ### immutable
 
+it might be failed edit `request.data` directly. because data is immutable.
+
 ```python
 from django.db.models.query import QuerySet
 
@@ -58,3 +60,7 @@ def create(self, request, *args, **kwargs):
    data = QuerySet.copy(request.data)
    # now you can edit
 ```
+
+#### Read more
+
+- stackoverflow [this-querydict-instance-is-immutable](https://stackoverflow.com/questions/44717442/this-querydict-instance-is-immutable)
