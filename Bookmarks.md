@@ -6,3 +6,7 @@
 git reset --hard
 git pull
 ```
+
+## markdown
+
+- see do & don't do practice [basic-syntax](https://www.markdownguide.org/basic-syntax/)
