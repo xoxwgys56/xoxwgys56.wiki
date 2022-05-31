@@ -61,3 +61,9 @@ destroy exist resource
 
 - 404: resource not found
 - 410: resource already removed
+
+# Cases
+
+## PUT with empty body
+
+according to stackoverflow [is-an-http-put-request-required-to-include-a-body](https://stackoverflow.com/questions/1233372/is-an-http-put-request-required-to-include-a-body). specified `Content-Length: 0`
