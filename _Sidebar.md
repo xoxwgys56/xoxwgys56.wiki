@@ -1,5 +1,5 @@
-# quick menu
+# QUICK MENU
 
-- [django](./Django)
+- [DJANGO](./Django)
 - [REST](./REST-API)
-- [book marks](./Bookmarks)
+- [📕 📕 📕](./Bookmarks)
