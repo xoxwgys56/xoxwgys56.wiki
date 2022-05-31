@@ -4,11 +4,11 @@ this is xoxwgys56's archive.
 
 ## web
 
-- [Django](./Django.md)
-- [REST](./REST-API.md)
-- [Auth](./auth.md)
+- [Django](./Django)
+- [REST](./REST-API)
+- [Auth](./auth)
 
 ## others
 
-- [python3](./Python.--%F0%9F%90%8D.md)
-- [glossaries](./Glossaries.md)
+- [python3](./Python.--%F0%9F%90%8D)
+- [glossaries](./Glossaries)
