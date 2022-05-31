@@ -46,3 +46,15 @@ get multiple model instance using array.
 ```python
 model_list_from_filter = ModelClass.objects.filter(pk__in=instance_id_of_array)
 ```
+
+## 👀 View
+
+### immutable
+
+```python
+from django.db.models.query import QuerySet
+
+def create(self, request, *args, **kwargs):
+   data = QuerySet.copy(request.data)
+   # now you can edit
+```
