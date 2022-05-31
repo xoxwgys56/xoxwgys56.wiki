@@ -87,6 +87,33 @@ copied from [django-rest-framework-getting-a-model-instance-after-serialization]
 model_obj = serializer.save()
 ```
 
+## 🛸 Serializer
+
+### validate field
+
+define *validate_* prefix method inside of serializer class.
+
+```python
+from rest_framework import serializers
+
+
+class MyModelSerializer(serializers.ModelSerializer):
+   def validate_field_name(self, field_instance: FieldModel):
+      """if valid return field_instance, or not raise `serializers.ValidationError"""
+      # some logic ...
+      # failed, raise exception
+
+      # can access current data like below:
+      instance_data: dict = self.initial_data # {'id': 4, 'name': 'r2d2', 'foreign_field': UUID('...')}
+
+      return  field_instance
+```
+
+#### Read more
+
+- medium [custom-validations-for-serializer-fields-django-rest-framework](https://micropyramid.medium.com/custom-validations-for-serializer-fields-django-rest-framework-44feabc1d06b)
+
+
 ## [Response](https://www.django-rest-framework.org/api-guide/responses/)
 
 ### Response
